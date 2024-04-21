@@ -1,1 +1,1 @@
-![spotbnb schema](https://imgur.com/K7p2w8N)
+![spotbnb schema](https://imgur.com/a/pqRxgf6)
